@@ -3,19 +3,51 @@
  "product": "efos-videosynth",
  "presets": [
   {
-   "id": "init",
-   "name": "INIT",
-   "file": "init.efos.json"
-  },
-  {
-   "id": "cam",
-   "name": "CAM FEED",
-   "file": "cam.efos.json"
-  },
-  {
    "id": "avatar",
    "name": "3D AVATAR",
    "file": "avatar.efos.json"
+  },
+  {
+   "id": "70-s",
+   "name": "70'S",
+   "file": "70-s.efos.json",
+   "thumb": "thumbs/70-s.jpg"
+  },
+  {
+   "id": "70-scommercial",
+   "name": "70'SCOMMERCIAL",
+   "file": "70-scommercial.efos.json",
+   "thumb": "thumbs/70-scommercial.jpg"
+  },
+  {
+   "id": "abstract-film",
+   "name": "ABSTRACT FILM",
+   "file": "abstract-film.efos.json",
+   "thumb": "thumbs/abstract-film.jpg"
+  },
+  {
+   "id": "acrylicblowjob",
+   "name": "ACRYLICBLOWJOB",
+   "file": "acrylicblowjob.efos.json",
+   "thumb": "thumbs/acrylicblowjob.jpg"
+  },
+  {
+   "id": "aeroplaneoverthesea",
+   "name": "AEROPLANEOVERTHESEA",
+   "file": "aeroplaneoverthesea.efos.json",
+   "thumb": "thumbs/aeroplaneoverthesea.jpg"
+  },
+  {
+   "id": "almostperfect",
+   "name": "ALMOSTPERFECT",
+   "file": "almostperfect.efos.json",
+   "thumb": "thumbs/almostperfect.jpg"
+  },
+  {
+   "id": "almostvector",
+   "name": "ALMOSTVECTOR",
+   "file": "almostvector.efos.json",
+   "thumb": "thumbs/almostvector.jpg"
   },
   {
    "id": "analog",
@@ -23,9 +55,589 @@
    "file": "analog.efos.json"
   },
   {
+   "id": "beautiful-crystals",
+   "name": "BEAUTIFUL CRYSTALS",
+   "file": "beautiful-crystals.efos.json",
+   "thumb": "thumbs/beautiful-crystals.jpg"
+  },
+  {
+   "id": "bigblue",
+   "name": "BIGBLUE",
+   "file": "bigblue.efos.json",
+   "thumb": "thumbs/bigblue.jpg"
+  },
+  {
+   "id": "biologia",
+   "name": "BIOLOGIA",
+   "file": "biologia.efos.json",
+   "thumb": "thumbs/biologia.jpg"
+  },
+  {
+   "id": "blink",
+   "name": "BLINK",
+   "file": "blink.efos.json",
+   "thumb": "thumbs/blink.jpg"
+  },
+  {
+   "id": "bolletjes",
+   "name": "BOLLETJES",
+   "file": "bolletjes.efos.json",
+   "thumb": "thumbs/bolletjes.jpg"
+  },
+  {
+   "id": "bonjovi",
+   "name": "BONJOVI",
+   "file": "bonjovi.efos.json",
+   "thumb": "thumbs/bonjovi.jpg"
+  },
+  {
+   "id": "bravery",
+   "name": "BRAVERY",
+   "file": "bravery.efos.json",
+   "thumb": "thumbs/bravery.jpg"
+  },
+  {
+   "id": "brokenclouds",
+   "name": "BROKENCLOUDS",
+   "file": "brokenclouds.efos.json",
+   "thumb": "thumbs/brokenclouds.jpg"
+  },
+  {
+   "id": "bubblebootie",
+   "name": "BUBBLEBOOTIE",
+   "file": "bubblebootie.efos.json",
+   "thumb": "thumbs/bubblebootie.jpg"
+  },
+  {
+   "id": "bubbleclouds",
+   "name": "BUBBLECLOUDS",
+   "file": "bubbleclouds.efos.json",
+   "thumb": "thumbs/bubbleclouds.jpg"
+  },
+  {
+   "id": "bubblicious",
+   "name": "BUBBLICIOUS",
+   "file": "bubblicious.efos.json",
+   "thumb": "thumbs/bubblicious.jpg"
+  },
+  {
+   "id": "cam",
+   "name": "CAM FEED",
+   "file": "cam.efos.json"
+  },
+  {
+   "id": "camchaos",
+   "name": "CAMCHAOS",
+   "file": "camchaos.efos.json",
+   "thumb": "thumbs/camchaos.jpg"
+  },
+  {
+   "id": "candyclouds",
+   "name": "CANDYCLOUDS",
+   "file": "candyclouds.efos.json",
+   "thumb": "thumbs/candyclouds.jpg"
+  },
+  {
+   "id": "circle",
+   "name": "CIRCLE",
+   "file": "circle.efos.json",
+   "thumb": "thumbs/circle.jpg"
+  },
+  {
+   "id": "circle-displace",
+   "name": "CIRCLE DISPLACE",
+   "file": "circle-displace.efos.json",
+   "thumb": "thumbs/circle-displace.jpg"
+  },
+  {
+   "id": "cloud",
+   "name": "CLOUD",
+   "file": "cloud.efos.json",
+   "thumb": "thumbs/cloud.jpg"
+  },
+  {
+   "id": "cloud9",
+   "name": "CLOUD9",
+   "file": "cloud9.efos.json",
+   "thumb": "thumbs/cloud9.jpg"
+  },
+  {
+   "id": "cool",
+   "name": "COOL",
+   "file": "cool.efos.json",
+   "thumb": "thumbs/cool.jpg"
+  },
+  {
+   "id": "coolthing",
+   "name": "COOLTHING",
+   "file": "coolthing.efos.json",
+   "thumb": "thumbs/coolthing.jpg"
+  },
+  {
+   "id": "coralfuck",
+   "name": "CORALFUCK",
+   "file": "coralfuck.efos.json",
+   "thumb": "thumbs/coralfuck.jpg"
+  },
+  {
+   "id": "crystaljungle",
+   "name": "CRYSTALJUNGLE",
+   "file": "crystaljungle.efos.json",
+   "thumb": "thumbs/crystaljungle.jpg"
+  },
+  {
+   "id": "data",
+   "name": "DATA",
+   "file": "data.efos.json",
+   "thumb": "thumbs/data.jpg"
+  },
+  {
+   "id": "default",
+   "name": "DEFAULT",
+   "file": "default.efos.json",
+   "thumb": "thumbs/default.jpg"
+  },
+  {
+   "id": "demoneyetrip",
+   "name": "DEMONEYETRIP",
+   "file": "demoneyetrip.efos.json",
+   "thumb": "thumbs/demoneyetrip.jpg"
+  },
+  {
+   "id": "devinesign",
+   "name": "DEVINESIGN",
+   "file": "devinesign.efos.json",
+   "thumb": "thumbs/devinesign.jpg"
+  },
+  {
+   "id": "dikkeruizen",
+   "name": "DIKKERUIZEN",
+   "file": "dikkeruizen.efos.json",
+   "thumb": "thumbs/dikkeruizen.jpg"
+  },
+  {
+   "id": "dreamcube",
+   "name": "DREAMCUBE",
+   "file": "dreamcube.efos.json",
+   "thumb": "thumbs/dreamcube.jpg"
+  },
+  {
+   "id": "eatinglines",
+   "name": "EATINGLINES",
+   "file": "eatinglines.efos.json",
+   "thumb": "thumbs/eatinglines.jpg"
+  },
+  {
+   "id": "entersandman",
+   "name": "ENTERSANDMAN",
+   "file": "entersandman.efos.json",
+   "thumb": "thumbs/entersandman.jpg"
+  },
+  {
+   "id": "firecandy",
+   "name": "FIRECANDY",
+   "file": "firecandy.efos.json",
+   "thumb": "thumbs/firecandy.jpg"
+  },
+  {
+   "id": "flywheel",
+   "name": "FLYWHEEL",
+   "file": "flywheel.efos.json",
+   "thumb": "thumbs/flywheel.jpg"
+  },
+  {
+   "id": "goodthing",
+   "name": "GOODTHING",
+   "file": "goodthing.efos.json",
+   "thumb": "thumbs/goodthing.jpg"
+  },
+  {
+   "id": "graancirkel",
+   "name": "GRAANCIRKEL",
+   "file": "graancirkel.efos.json",
+   "thumb": "thumbs/graancirkel.jpg"
+  },
+  {
+   "id": "gradients",
+   "name": "GRADIENTS",
+   "file": "gradients.efos.json",
+   "thumb": "thumbs/gradients.jpg"
+  },
+  {
+   "id": "graincluod",
+   "name": "GRAINCLUOD",
+   "file": "graincluod.efos.json",
+   "thumb": "thumbs/graincluod.jpg"
+  },
+  {
+   "id": "graspol",
+   "name": "GRASPOL",
+   "file": "graspol.efos.json",
+   "thumb": "thumbs/graspol.jpg"
+  },
+  {
+   "id": "hailsatan",
+   "name": "HAILSATAN",
+   "file": "hailsatan.efos.json",
+   "thumb": "thumbs/hailsatan.jpg"
+  },
+  {
+   "id": "harde",
+   "name": "HARDE",
+   "file": "harde.efos.json",
+   "thumb": "thumbs/harde.jpg"
+  },
+  {
+   "id": "hardespullen",
+   "name": "HARDESPULLEN",
+   "file": "hardespullen.efos.json",
+   "thumb": "thumbs/hardespullen.jpg"
+  },
+  {
+   "id": "heavytriangles",
+   "name": "HEAVYTRIANGLES",
+   "file": "heavytriangles.efos.json",
+   "thumb": "thumbs/heavytriangles.jpg"
+  },
+  {
+   "id": "hemaschool",
+   "name": "HEMASCHOOL",
+   "file": "hemaschool.efos.json",
+   "thumb": "thumbs/hemaschool.jpg"
+  },
+  {
+   "id": "in-bloom",
+   "name": "IN BLOOM",
+   "file": "in-bloom.efos.json",
+   "thumb": "thumbs/in-bloom.jpg"
+  },
+  {
+   "id": "init",
+   "name": "INIT",
+   "file": "init.efos.json"
+  },
+  {
+   "id": "laserphototriangles",
+   "name": "LASERPHOTOTRIANGLES",
+   "file": "laserphototriangles.efos.json",
+   "thumb": "thumbs/laserphototriangles.jpg"
+  },
+  {
+   "id": "layerednoises",
+   "name": "LAYEREDNOISES",
+   "file": "layerednoises.efos.json",
+   "thumb": "thumbs/layerednoises.jpg"
+  },
+  {
+   "id": "lijn",
+   "name": "LIJN",
+   "file": "lijn.efos.json",
+   "thumb": "thumbs/lijn.jpg"
+  },
+  {
+   "id": "linesnshapes",
+   "name": "LINESNSHAPES",
+   "file": "linesnshapes.efos.json",
+   "thumb": "thumbs/linesnshapes.jpg"
+  },
+  {
+   "id": "linetattoo",
+   "name": "LINETATTOO",
+   "file": "linetattoo.efos.json",
+   "thumb": "thumbs/linetattoo.jpg"
+  },
+  {
+   "id": "louder",
+   "name": "LOUDER",
+   "file": "louder.efos.json",
+   "thumb": "thumbs/louder.jpg"
+  },
+  {
+   "id": "madness",
+   "name": "MADNESS",
+   "file": "madness.efos.json",
+   "thumb": "thumbs/madness.jpg"
+  },
+  {
+   "id": "middleearth",
+   "name": "MIDDLEEARTH",
+   "file": "middleearth.efos.json",
+   "thumb": "thumbs/middleearth.jpg"
+  },
+  {
+   "id": "mirrorshatter",
+   "name": "MIRRORSHATTER",
+   "file": "mirrorshatter.efos.json",
+   "thumb": "thumbs/mirrorshatter.jpg"
+  },
+  {
+   "id": "missilecommand",
+   "name": "MISSILECOMMAND",
+   "file": "missilecommand.efos.json",
+   "thumb": "thumbs/missilecommand.jpg"
+  },
+  {
+   "id": "mixedmedia",
+   "name": "MIXEDMEDIA",
+   "file": "mixedmedia.efos.json",
+   "thumb": "thumbs/mixedmedia.jpg"
+  },
+  {
+   "id": "mixedmedia-prt2",
+   "name": "MIXEDMEDIA_PRT2",
+   "file": "mixedmedia-prt2.efos.json",
+   "thumb": "thumbs/mixedmedia-prt2.jpg"
+  },
+  {
+   "id": "mooiedans",
+   "name": "MOOIEDANS",
+   "file": "mooiedans.efos.json",
+   "thumb": "thumbs/mooiedans.jpg"
+  },
+  {
+   "id": "mooiwel",
+   "name": "MOOIWEL",
+   "file": "mooiwel.efos.json",
+   "thumb": "thumbs/mooiwel.jpg"
+  },
+  {
+   "id": "mosterd",
+   "name": "MOSTERD",
+   "file": "mosterd.efos.json",
+   "thumb": "thumbs/mosterd.jpg"
+  },
+  {
+   "id": "naeboel",
+   "name": "NAEBOEL",
+   "file": "naeboel.efos.json",
+   "thumb": "thumbs/naeboel.jpg"
+  },
+  {
+   "id": "nice3dthings",
+   "name": "NICE3DTHINGS",
+   "file": "nice3dthings.efos.json",
+   "thumb": "thumbs/nice3dthings.jpg"
+  },
+  {
+   "id": "noise",
+   "name": "NOISE",
+   "file": "noise.efos.json",
+   "thumb": "thumbs/noise.jpg"
+  },
+  {
+   "id": "noiseeater",
+   "name": "NOISEEATER",
+   "file": "noiseeater.efos.json",
+   "thumb": "thumbs/noiseeater.jpg"
+  },
+  {
+   "id": "noisy",
+   "name": "NOISY",
+   "file": "noisy.efos.json",
+   "thumb": "thumbs/noisy.jpg"
+  },
+  {
+   "id": "nothingmatters",
+   "name": "NOTHINGMATTERS",
+   "file": "nothingmatters.efos.json",
+   "thumb": "thumbs/nothingmatters.jpg"
+  },
+  {
+   "id": "oilmirror",
+   "name": "OILMIRROR",
+   "file": "oilmirror.efos.json",
+   "thumb": "thumbs/oilmirror.jpg"
+  },
+  {
+   "id": "orgasmic",
+   "name": "ORGASMIC",
+   "file": "orgasmic.efos.json",
+   "thumb": "thumbs/orgasmic.jpg"
+  },
+  {
+   "id": "partyplant",
+   "name": "PARTYPLANT",
+   "file": "partyplant.efos.json",
+   "thumb": "thumbs/partyplant.jpg"
+  },
+  {
+   "id": "patch-13-12-2026-20-11-34",
+   "name": "PATCH 13/12/2026, 20:11:34",
+   "file": "patch-13-12-2026-20-11-34.efos.json",
+   "thumb": "thumbs/patch-13-12-2026-20-11-34.jpg"
+  },
+  {
+   "id": "patch-24-12-2026-14-59-29",
+   "name": "PATCH 24/12/2026, 14:59:29",
+   "file": "patch-24-12-2026-14-59-29.efos.json",
+   "thumb": "thumbs/patch-24-12-2026-14-59-29.jpg"
+  },
+  {
+   "id": "perfecto",
+   "name": "PERFECTO",
+   "file": "perfecto.efos.json",
+   "thumb": "thumbs/perfecto.jpg"
+  },
+  {
+   "id": "poenkie",
+   "name": "POENKIE",
+   "file": "poenkie.efos.json",
+   "thumb": "thumbs/poenkie.jpg"
+  },
+  {
+   "id": "probeer",
+   "name": "PROBEER",
+   "file": "probeer.efos.json",
+   "thumb": "thumbs/probeer.jpg"
+  },
+  {
+   "id": "psychedelic",
+   "name": "PSYCHEDELIC",
+   "file": "psychedelic.efos.json",
+   "thumb": "thumbs/psychedelic.jpg"
+  },
+  {
+   "id": "pung",
+   "name": "PUNG",
+   "file": "pung.efos.json",
+   "thumb": "thumbs/pung.jpg"
+  },
+  {
+   "id": "punk",
+   "name": "PUNK",
+   "file": "punk.efos.json",
+   "thumb": "thumbs/punk.jpg"
+  },
+  {
+   "id": "punkzine",
+   "name": "PUNKZINE",
+   "file": "punkzine.efos.json",
+   "thumb": "thumbs/punkzine.jpg"
+  },
+  {
+   "id": "purpletri",
+   "name": "PURPLETRI",
+   "file": "purpletri.efos.json",
+   "thumb": "thumbs/purpletri.jpg"
+  },
+  {
+   "id": "rancid",
+   "name": "RANCID",
+   "file": "rancid.efos.json",
+   "thumb": "thumbs/rancid.jpg"
+  },
+  {
+   "id": "satan",
+   "name": "SATAN",
+   "file": "satan.efos.json",
+   "thumb": "thumbs/satan.jpg"
+  },
+  {
+   "id": "sataniscalling",
+   "name": "SATANISCALLING",
+   "file": "sataniscalling.efos.json",
+   "thumb": "thumbs/sataniscalling.jpg"
+  },
+  {
+   "id": "seashore",
+   "name": "SEASHORE",
+   "file": "seashore.efos.json",
+   "thumb": "thumbs/seashore.jpg"
+  },
+  {
+   "id": "skitterend",
+   "name": "SKITTEREND",
+   "file": "skitterend.efos.json",
+   "thumb": "thumbs/skitterend.jpg"
+  },
+  {
+   "id": "smokenmirrors",
+   "name": "SMOKENMIRRORS",
+   "file": "smokenmirrors.efos.json",
+   "thumb": "thumbs/smokenmirrors.jpg"
+  },
+  {
+   "id": "softring",
+   "name": "SOFTRING",
+   "file": "softring.efos.json",
+   "thumb": "thumbs/softring.jpg"
+  },
+  {
+   "id": "spacerace",
+   "name": "SPACERACE",
+   "file": "spacerace.efos.json",
+   "thumb": "thumbs/spacerace.jpg"
+  },
+  {
    "id": "spacetime",
    "name": "SPACETIME",
    "file": "spacetime.efos.json"
+  },
+  {
+   "id": "spulletjes",
+   "name": "SPULLETJES",
+   "file": "spulletjes.efos.json",
+   "thumb": "thumbs/spulletjes.jpg"
+  },
+  {
+   "id": "squeen",
+   "name": "SQUEEN",
+   "file": "squeen.efos.json",
+   "thumb": "thumbs/squeen.jpg"
+  },
+  {
+   "id": "swarm",
+   "name": "SWARM",
+   "file": "swarm.efos.json",
+   "thumb": "thumbs/swarm.jpg"
+  },
+  {
+   "id": "test",
+   "name": "TEST",
+   "file": "test.efos.json",
+   "thumb": "thumbs/test.jpg"
+  },
+  {
+   "id": "things",
+   "name": "THINGS",
+   "file": "things.efos.json",
+   "thumb": "thumbs/things.jpg"
+  },
+  {
+   "id": "timebomb",
+   "name": "TIMEBOMB",
+   "file": "timebomb.efos.json",
+   "thumb": "thumbs/timebomb.jpg"
+  },
+  {
+   "id": "toxicunited",
+   "name": "TOXICUNITED",
+   "file": "toxicunited.efos.json",
+   "thumb": "thumbs/toxicunited.jpg"
+  },
+  {
+   "id": "trypofobie",
+   "name": "TRYPOFOBIE",
+   "file": "trypofobie.efos.json",
+   "thumb": "thumbs/trypofobie.jpg"
+  },
+  {
+   "id": "vectorboer",
+   "name": "VECTORBOER",
+   "file": "vectorboer.efos.json",
+   "thumb": "thumbs/vectorboer.jpg"
+  },
+  {
+   "id": "weirdballs",
+   "name": "WEIRDBALLS",
+   "file": "weirdballs.efos.json",
+   "thumb": "thumbs/weirdballs.jpg"
+  },
+  {
+   "id": "whynot",
+   "name": "WHYNOT",
+   "file": "whynot.efos.json",
+   "thumb": "thumbs/whynot.jpg"
   }
  ]
 }
