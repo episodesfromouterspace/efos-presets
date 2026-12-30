@@ -1,0 +1,31 @@
+{
+ "version": 1,
+ "product": "efos-videosynth",
+ "presets": [
+  {
+   "id": "init",
+   "name": "INIT",
+   "file": "init.efos.json"
+  },
+  {
+   "id": "cam",
+   "name": "CAM FEED",
+   "file": "cam.efos.json"
+  },
+  {
+   "id": "avatar",
+   "name": "3D AVATAR",
+   "file": "avatar.efos.json"
+  },
+  {
+   "id": "analog",
+   "name": "ANALOG FEEDBACK",
+   "file": "analog.efos.json"
+  },
+  {
+   "id": "spacetime",
+   "name": "SPACETIME",
+   "file": "spacetime.efos.json"
+  }
+ ]
+}
